@@ -49,6 +49,17 @@ Configure a trusted publisher for your gem on RubyGems.org, then use:
 No additional inputs are required. The action will automatically use OIDC to authenticate
 with RubyGems.org as a trusted publisher.
 
+To push the first release of a new gem via a pending trusted publisher,
+also pass the ID of the RubyGems.org account that will own the gem with the `owner` input.
+The ID is shown on the account's Pending Trusted Publishers page.
+
+```yaml
+- name: Configure RubyGems Credentials
+  uses: step-security/configure-rubygems-credentials@v2
+  with:
+    owner: '12345'
+```
+
 ### OIDC API Key Role
 
 Alternatively, you can create an OIDC API Key Role on RubyGems.org and reference it
@@ -102,6 +113,9 @@ jobs:
 
 See [action.yml](action.yml) for the full documentation for this action's inputs
 and outputs.
+
+> [!NOTE]
+> It is recommended that you replace the version ranges in the Actions with specific SHA hashes to ensure that the workflow does not break with updates, and does not pick up a new version if any of these Actions were compromised.
 
 ### Static API token in repository secrets
 
