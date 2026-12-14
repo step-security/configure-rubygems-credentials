@@ -1,6 +1,6 @@
 {
   "name": "@step-security/configure-rubygems-credentials",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "private": true,
   "description": "GitHub action to configure RubyGems credentials",
   "main": "lib/main.js",
@@ -37,7 +37,6 @@
   "devDependencies": {
     "@swc/core": "^1.16.22",
     "@swc/jest": "^0.2.39",
-    "@eslint/js": "^10.0.1",
     "@types/mock-fs": "^4.13.4",
     "@types/node": "^26.0.1",
     "@vercel/ncc": "^0.45.0",
@@ -47,8 +46,7 @@
     "oxlint": "^1.95.0",
     "oxlint-tsgolint": "^7.0.2008",
     "prettier": "^3.3.3",
-    "typescript": "^7.0.2",
-    "typescript-eslint": "^8.62.1"
+    "typescript": "^7.0.2"
   },
   "homepage": "https://github.com/step-security/configure-rubygems-credentials#readme",
   "bugs": {

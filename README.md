@@ -114,9 +114,6 @@ jobs:
 See [action.yml](action.yml) for the full documentation for this action's inputs
 and outputs.
 
-> [!NOTE]
-> It is recommended that you replace the version ranges in the Actions with specific SHA hashes to ensure that the workflow does not break with updates, and does not pick up a new version if any of these Actions were compromised.
-
 ### Static API token in repository secrets
 
 ```yaml
