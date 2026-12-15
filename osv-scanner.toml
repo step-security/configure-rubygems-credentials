@@ -1,0 +1,15 @@
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "dev-only transitive dep of jest; not bundled in dist/; no fixed jest release yet"
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "dev-only transitive dep of jest; not bundled in dist/; no fixed jest release yet"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "dev-only transitive dep of jest; not bundled in dist/; no fixed jest release yet"
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "dev-only transitive dep of jest; not bundled in dist/; no fixed jest release yet"
