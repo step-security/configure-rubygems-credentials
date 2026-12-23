@@ -7,3 +7,12 @@
   "include": ["src", "__tests__"],
   "exclude": ["node_modules"]
 }
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "."
+  },
+  "include": ["src", "__tests__"],
+  "exclude": ["node_modules"]
+}
